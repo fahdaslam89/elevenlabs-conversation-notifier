@@ -10,7 +10,7 @@ Secure via URL token or HMAC, with logs, rate limiting, and tidy summaries.
 ---
 
 ## Contributors
-- [fahdaslam89](https://github.com/fahdaslam89)
+- [fahdaslam](https://github.com/fahdaslam)
 - [WP Ventra](https://wpventra.com)
 
 ---
